@@ -1,0 +1,31 @@
+model,rank,movie_id,title,users_recommended_to,share_of_users
+popularity,1,593,"Silence of the Lambs, The (1991)",3471,0.5746688741721855
+popularity,2,2571,"Matrix, The (1999)",3469,0.5743377483443709
+popularity,3,1270,Back to the Future (1985),3464,0.5735099337748344
+popularity,4,2028,Saving Private Ryan (1998),3399,0.562748344370861
+popularity,5,589,Terminator 2: Judgment Day (1991),3398,0.5625827814569536
+popularity,6,480,Jurassic Park (1993),3373,0.5584437086092715
+popularity,7,1210,Star Wars: Episode VI - Return of the Jedi (1983),3163,0.5236754966887417
+popularity,8,1580,Men in Black (1997),3153,0.5220198675496689
+popularity,9,1196,Star Wars: Episode V - The Empire Strikes Back (1980),3056,0.5059602649006623
+popularity,10,260,Star Wars: Episode IV - A New Hope (1977),3051,0.5051324503311259
+item neighbours,1,2571,"Matrix, The (1999)",2275,0.37665562913907286
+item neighbours,2,1196,Star Wars: Episode V - The Empire Strikes Back (1980),2161,0.3577814569536424
+item neighbours,3,1580,Men in Black (1997),2105,0.3485099337748344
+item neighbours,4,1265,Groundhog Day (1993),1771,0.29321192052980133
+item neighbours,5,260,Star Wars: Episode IV - A New Hope (1977),1602,0.2652317880794702
+item neighbours,6,1270,Back to the Future (1985),1568,0.2596026490066225
+item neighbours,7,608,Fargo (1996),1486,0.24602649006622518
+item neighbours,8,296,Pulp Fiction (1994),1459,0.24155629139072848
+item neighbours,9,589,Terminator 2: Judgment Day (1991),1438,0.2380794701986755
+item neighbours,10,457,"Fugitive, The (1993)",1383,0.22897350993377483
+PureSVD,1,2396,Shakespeare in Love (1998),594,0.09834437086092715
+PureSVD,2,527,Schindler's List (1993),580,0.09602649006622517
+PureSVD,3,318,"Shawshank Redemption, The (1994)",538,0.0890728476821192
+PureSVD,4,2028,Saving Private Ryan (1998),523,0.08658940397350993
+PureSVD,5,2858,American Beauty (1999),522,0.08642384105960264
+PureSVD,6,110,Braveheart (1995),499,0.0826158940397351
+PureSVD,7,2997,Being John Malkovich (1999),494,0.08178807947019867
+PureSVD,8,1196,Star Wars: Episode V - The Empire Strikes Back (1980),492,0.0814569536423841
+PureSVD,9,608,Fargo (1996),491,0.08129139072847683
+PureSVD,10,2762,"Sixth Sense, The (1999)",484,0.08013245033112583

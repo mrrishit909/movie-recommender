@@ -1,0 +1,28 @@
+{
+  "pulled": "2026-10-03",
+  "url": "https://files.grouplens.org/datasets/movielens/ml-1m.zip",
+  "zip_bytes": 5917549,
+  "zip_sha256": "a6898adb50b9ca05aa231689da44c217cb524e7ebd39d264c56e2832f2c54e20",
+  "files": {
+    "ratings.dat": {
+      "bytes": 24594131,
+      "rows": 1000209,
+      "sha256": "506d64ca44484487c11dc2d9a28de5c54948213e6b96285e298afe28d6ea4e0f"
+    },
+    "movies.dat": {
+      "bytes": 171308,
+      "rows": 3883,
+      "sha256": "0140fc2356357c1a851d0f52e893a1e4d3696df632c4141cea8d5bc3d621f0b9"
+    },
+    "users.dat": {
+      "bytes": 134368,
+      "rows": 6040,
+      "sha256": "1dc3a95300cb19f7c10e027daf29b8cdf1d908dab65b5edfb45950aa389a10a3"
+    },
+    "README": {
+      "bytes": 5577,
+      "rows": 170,
+      "sha256": "2d5ddce86ccbd247207456165827b4b9ddf27282bca93807d4c763e28414f133"
+    }
+  }
+}

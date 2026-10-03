@@ -1,0 +1,7 @@
+key,value
+users,6040.0
+movies,3706.0
+svd_over_popularity_last,2.5305164319248825
+svd_over_popularity_random,3.4344660194174756
+svd_random_over_last,2.6252319109461966
+popularity_random_over_last,1.9342723004694833

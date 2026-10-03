@@ -1,0 +1,7 @@
+protocol,model_a,model_b,only_a_hits,only_b_hits,p_value
+last item,item neighbours,popularity,283,96,1.6283280918890675e-22
+last item,PureSVD,popularity,464,138,3.713837037437271e-42
+last item,PureSVD,item neighbours,296,157,6.383236193358212e-11
+random item,item neighbours,popularity,634,114,3.097462834503696e-88
+random item,PureSVD,popularity,1181,178,8.344330088059239e-182
+random item,PureSVD,item neighbours,693,210,6.544923993486827e-61

@@ -1,0 +1,28 @@
+check,value
+ratings,1000209.0
+users,6040.0
+movies listed,3883.0
+movies rated,3706.0
+listed movies nobody rated,177.0
+duplicate user-movie pairs,0.0
+rating values,5.0
+fewest ratings by a user,20.0
+median ratings by a user,96.0
+most ratings by a user,2314.0
+median ratings of a movie,123.5
+most ratings of a movie,3428.0
+movies with fewer than 5 ratings,290.0
+share of the user-movie matrix that is filled,0.044683625622312845
+first rating,20000425.0
+last rating,20030228.0
+ratings made in 2000,904757.0
+users whose last second holds more than one rating,2544.0
+movie titles with a character outside ASCII,50.0
+last item: training ratings,994169.0
+last item: test cases,6040.0
+"last item: candidate movies per user, fewest",1393.0
+"last item: candidate movies per user, most",3687.0
+random item: training ratings,994169.0
+random item: test cases,6040.0
+"random item: candidate movies per user, fewest",1393.0
+"random item: candidate movies per user, most",3687.0
